@@ -35,6 +35,15 @@ const INFO = {
 
 	projects: [
 	{
+		title: "Agent-OS: A Local Multi-Agent System for Job Search",
+		description:
+			"A personal AI agent that helps run my job search. I chat with it in plain language, like \"reach out to this recruiter\" or \"prep me for Friday's interview\", and an orchestrator hands each request to the right specialist: agents that match my resumes to a role, write cold emails and follow-ups, watch my inbox for replies, and help me prepare for interviews. The agents act through MCP servers for Gmail and email sending, and nothing leaves my machine without my approval. Short-term memory follows the current conversation, while long-term memory remembers past chats, contacts, and outreach history, so it picks up where we left off. It all runs on small open models on my laptop.",
+		logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/python/python.png",
+		linkText: "View Project",
+		link: "https://github.com/vishwajeet-hogale/Agent-OS",
+	},
+
+	{
 		title: "MedCaption: Deep Learning Framework for Automated Medical Image Captioning",
 		description:
 			"Built a medical image captioning model using DeiT + BERT + LSTM after experimenting with CLIP, ResNet + LSTM, ResNet + LLaMA, and DeIT + LLaMA, improving caption quality and medical relevance. Developed a custom data preprocessing pipeline leveraging transformer-based embeddings, leading to a 15% increase in BLEU score for image caption relevance.",
